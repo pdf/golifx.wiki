@@ -1,14 +1,14 @@
 ## lifx docs
 
-generate markdown documentation at <path>
+generate markdown documentation at \<path\>
 
 ### Synopsis
 
 
-generate markdown documentation at <path>
+generate markdown documentation at \<path\>
 
 ```
-lifx docs <path>
+lifx docs \<path\>
 ```
 
 ### Options

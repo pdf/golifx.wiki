@@ -16,8 +16,8 @@
 ```
 
 ### SEE ALSO
-* [lifx bashcomp](lifx_bashcomp)	 - generate bash completion at <file>
-* [lifx docs](lifx_docs)	 - generate markdown documentation at <path>
+* [lifx bashcomp](lifx_bashcomp)	 - generate bash completion at \<file\>
+* [lifx docs](lifx_docs)	 - generate markdown documentation at \<path\>
 * [lifx help](lifx_help)	 - Help about any command
 * [lifx light](lifx_light)	 - interact with lights
 

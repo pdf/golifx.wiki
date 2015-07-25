@@ -1,14 +1,14 @@
 ## lifx bashcomp
 
-generate bash completion at <file>
+generate bash completion at \<file\>
 
 ### Synopsis
 
 
-generate bash completion at <file>
+generate bash completion at \<file\>
 
 ```
-lifx bashcomp <filename>
+lifx bashcomp \<filename\>
 ```
 
 ### Options
